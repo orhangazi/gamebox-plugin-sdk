@@ -1,0 +1,21 @@
+{
+  "id": "example.demo",
+  "platform": "demo",
+  "storeId": 9001,
+  "type": "store",
+  "apiVersion": 1,
+  "name": "Demo Store",
+  "author": "Example",
+  "version": "1.0.0",
+  "entryPoint": "plugin.exe",
+  "platforms": [
+    "windows-x64"
+  ],
+  "capabilities": [
+    "library",
+    "getInstalledGames"
+  ],
+  "maxDownloads": 1,
+  "progressScope": "absoluteBytes",
+  "dependencies": []
+}
